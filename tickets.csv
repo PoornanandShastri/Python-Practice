@@ -1,0 +1,6 @@
+ticket_id,description,priority,status
+101,Application login failure,High,Open
+102,Payment gateway timeout,Medium,In Progress
+103,Unable to reset password,Low,Closed
+104,Database connection error,High,Open
+105,API response taking too long,Medium,In Progress
