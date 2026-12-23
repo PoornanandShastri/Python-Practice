@@ -1,0 +1,20 @@
+[
+    {
+        "ticket_id": 101,
+        "description": "Application login failure",
+        "priority": "High",
+        "status": "Open"
+    },
+    {
+        "ticket_id": 102,
+        "description": "Payment gateway timeout",
+        "priority": "Medium",
+        "status": "In Progress"
+    },
+    {
+        "ticket_id": 103,
+        "description": "Unable to reset password",
+        "priority": "Low",
+        "status": "Closed"
+    }
+]

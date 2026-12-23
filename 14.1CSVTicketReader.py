@@ -6,7 +6,7 @@
 # 5. Handle FileNotFoundError if the file does not exist.
 
 import csv
-from pathlib import Path
+#from pathlib import Path
 
 
 def read_tickets(file_path):
@@ -16,9 +16,11 @@ def read_tickets(file_path):
             reader = csv.DictReader(file)
             data=[]
             for row in reader:
+                try:
+                    row["ticket_id"]= int(row["ticket_id"])
+                except ValueError:
+                    raise ValueError(f"Invalid ticket id:{row['ticket_id']}") from None
                 data.append(row)
-            if not isinstance(data["ticket_id"], int) or isinstance(data["ticket_id"], bool):
-                raise ValueError("ticket_id must be an integer")
 
             return data
     except FileNotFoundError:
